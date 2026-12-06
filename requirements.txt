@@ -1,0 +1,10 @@
+# Both notebooks were run on Kaggle (Python 3.12 / 3.13, TensorFlow 2.16+).
+# Pin these to the exact versions from that environment before submitting.
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+tensorflow>=2.16
+lightgbm>=4.0
+missingno>=0.5
+matplotlib>=3.8
+seaborn>=0.13
