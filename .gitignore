@@ -1,0 +1,14 @@
+# data is never committed
+archive/
+data/
+*.csv
+
+# training artefacts
+*.keras
+*.h5
+runs/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
